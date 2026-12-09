@@ -262,3 +262,5 @@ npm run deploy
   (free tier) for the contact form.
 - Skill indicators intentionally show **no proficiency percentages** (no invented numbers).
 - Keep confidential company information out of `src/data/experience.js` and the gallery.
+#   a u t o m a t i o n - r o b o t i c s - p o r t f o l i o  
+ 
