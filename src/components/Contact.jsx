@@ -11,7 +11,7 @@ export default function Contact() {
   // 1. Create a free account at https://formspree.io
   // 2. Create a form and copy its endpoint ID (e.g. https://formspree.io/f/abcdwxyz)
   // 3. Paste it below and submissions will arrive in your email inbox.
-  const FORMSPREE_ENDPOINT = 'https://formspree.io/f/YOUR_FORM_ID'
+  const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mnpvjldk'
 
   const handleSubmit = async (e) => {
     e.preventDefault()
