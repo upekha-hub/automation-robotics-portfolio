@@ -12,6 +12,8 @@ export const experience = [
       'Supported electrical wiring, panel building and troubleshooting of production equipment.',
       'Worked with HMI/SCADA screens for machine monitoring.',
       'Participated in preventive maintenance and machine vision inspections.',
+      'AI-Based Industrial Arrow Detection and Repeat Counting System ',
+      'Industrial Machine Allocation Management Web Application.',
     ],
   },
   // Add more entries here, newest first.
